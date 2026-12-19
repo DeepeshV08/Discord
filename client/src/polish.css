@@ -1,0 +1,5 @@
+/* Flat Monochrome Polish — Zero Gradients */
+
+button, a, input, textarea, select {
+  -webkit-tap-highlight-color: transparent;
+}
